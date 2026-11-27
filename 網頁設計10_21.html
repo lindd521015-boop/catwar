@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>貓咪大戰爭</title>
+  <style>
+    body {
+      background-image: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)), url('貓背景圖02.jpg') !important;
+      background-size: cover !important;
+      background-position: center !important;
+      background-attachment: fixed !important;
+      background-repeat: no-repeat !important;
+    }
+    #content {
+      background-color: rgba(238, 238, 238, 0.85) !important; 
+    }
+    #menu {
+      background-color: rgba(236, 218, 252, 0.863) !important;
+    }
+/* 新增的樣式：將主選單按鈕改為漸層藥丸形狀與打勾圖示 */
+    #nav > li > a {
+      background: linear-gradient(to right, #ff5e7e, #f5235e) !important;
+      color: white !important;
+      border-radius: 50px !important;
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      padding: 10px 15px !important;
+      font-weight: normal !important;
+    }
+    
+    #nav > li > a::after {
+      content: "✔";
+      background-color: white;
+      color: #f5235e;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: "微軟正黑體", sans-serif;
+      background-color: #ddd;
+    }
+
+    h1, h2, p {
+      margin: 0;
+      padding: 0;
+    }
+
+    /* --- 頁首 --- */
+    #header {
+      background-color: #fdef74;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    #header h1 {
+      font-size: 32px;
+      color: #9b30ff;
+    }
+
+    #main {
+      display: flex;
+      min-height: 500px;
+    }
+
+    /* 左側選單 */
+    #menu {
+      background-color: #f3e8ff;
+      width: 20%;
+      padding: 20px 10px;
+      box-sizing: border-box;
+    }
+
+    #nav {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    #nav > li {
+      margin-bottom: 10px;
+    }
+
+    #nav li a {
+      display: block;
+      padding: 10px;
+      background-color: rgba(255, 139, 31, 0.15);
+      color: rgb(250, 81, 81);
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+    }
+
+    #nav li a:hover {
+      background-color: #3f2f10;
+      color: #ffffff;
+    }
+
+    /* --- 下拉選單 --- */
+    #nav li ul {
+      display: none;
+      position: static;
+      margin-left: 20px;
+      background-color: transparent;
+      padding: 0;
+      list-style: circle;
+    }
+
+    #nav li:hover > ul {
+      display: block;
+    }
+
+    #nav li ul li a {
+      background-color: transparent;
+      color: rgb(250, 81, 81);
+      padding: 6px 8px;
+      font-weight: normal;
+      border-radius: 5px;
+    }
+
+    #nav li ul li a:hover {
+      background-color: #3f2f10;
+      color: #ffffff;
+    }
+
+    /* 右側內容 */
+    #content {
+      background-color: #EEEEEE;
+      width: 80%;
+      padding: 30px;
+      box-sizing: border-box;
+      color: #333;
+    }
+
+    .A1 {
+      color: rgb(90, 21, 21);
+      text-align: left;
+      font-size: 30px;
+    }
+
+    #content h2 {
+      margin-bottom: 10px;
+    }
+
+    /* --- 頁尾 --- */
+    #footer {
+      background-color: #94fcf3;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 12px;
+      font-weight: bold;
+      color: #000;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 頁首 -->
+   <marquee style="color: #f5235e; font-size: 22px; font-weight: bold; margin-bottom: 20px;" scrollamount="15">
+        喵喵喵～貓咪準備征服全世界啦！
+      </marquee>   
+      <p>
+      </p>
+  <div id="header">
+    <h1>我要征服全世界</h1>
+  </div>
+
+  <div id="main">
+    <!-- 左側選單 -->
+    <div id="menu">
+      <ul id="nav">
+        <li>
+          <a href="#">網站</a>
+          <ul>
+            <li><a href="https://battlecats.club/">日版官方入口網站</a></li>
+            <li><a href="https://www.ponos.jp/zh/games/thebattlecats/">PONOS 遊戲事業總網</a></li>
+          </ul>
+        </li>
+        <li><a href="#">社群</a>
+            <ul>
+            <li><a href="https://x.com/PONOS_GAME">推特</a></li>
+            <li><a href="#" target="_blank">官方載點</a>
+               <ul>
+               <li><a href="https://play.google.com/store/apps/details?id=jp.co.ponos.battlecats&hl=zh_TW" target="_blank">GOOGLE PLAY商店</a></li>
+               <li><a href="https://www.youtube.com/@%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%81%AB%E3%82%83%E3%82%93" target="_blank">日本官方YOUTUBE</a></li>
+               <li><a href="https://www.nyanko-daishoten.jp/Page/battlecats.aspx" target="_blank">日版官方商品</a></li>
+               </ul>
+               </li> 
+            </ul>
+        </li>
+        <li><a href="#">角色</a>
+            <ul>
+            <li><a href="https://battlecats-db.com/" target="_blank">ネコ</a></li>
+          </ul>
+        </li>
+        <li><a href="#">場景</a></li>
+        <li><a href="#">音樂</a>
+            <ul>
+            <li><a href="https://www.youtube.com/watch?v=0ILyG8CmHnw" target="_blank">貓咪大戰爭牛肉麵</a></li>
+            <li><a href="https://www.youtube.com/watch?v=98rkeXHswGw&list=PLXY69oOMBjJ-6aNfgczSJuZnngr8iLaaF" target="_blank">貓戰音樂</a></li>
+          </ul>
+        </li>  
+      </ul>
+    </div>
+
+    <!-- 右側內容 -->
+    <div id="content">
+      <p>
+        <img src="貓戰.gif" width="500" height="375" alt="Reze">
+        <a href="https://event.wasabii.com.tw/bc/181008_cover/index.html" target="_blank">
+        <img src="貓戰.png" style="max-width: 45%; height: auto; margin-left: 150px; object-fit: contain; position: relative; top:25px;" alt="貓戰圖面">
+        </a>
+      </p>
+      <br><br><br><br><br><br>
+      </p>
+    </div>
+  </div>
+
+  <!-- 頁尾 -->
+  <div id="footer">
+     PONOS © ポノス株式會社
+  </div>
+</body>
+</html>
+
